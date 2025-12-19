@@ -1,0 +1,21 @@
+# General
+.DS_Store
+.idea/
+.vscode/
+
+# Backend (task_manager)
+task_manager/.env
+task_manager/vendor/
+task_manager/storage/*.key
+task_manager/storage/framework/cache/data/*
+task_manager/storage/framework/sessions/*
+task_manager/storage/framework/views/*
+task_manager/bootstrap/cache/*.php
+task_manager/public/storage
+task_manager/public/hot
+
+# Frontend (task_manager_frontend)
+task_manager_frontend/node_modules/
+task_manager_frontend/dist/
+task_manager_frontend/.env.local
+task_manager_frontend/.env.*.local
